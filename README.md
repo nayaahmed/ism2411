@@ -1,10 +1,10 @@
 # ISM2411 - Python for Business 
 
-**Name:** Your Name Here
+**Name:** Naya Ahmed
 
 **Semester:** Fall 2026
 
-**Instructor:** [Markum Reed]
+**Instructor:** Markum Reed
 
 ## About This Repo
 
